@@ -1,0 +1,12 @@
+:root {
+  --color-night: #120c1c;
+  --color-text: #fdf3e6;
+  --color-accent: #f3b9c4;
+  --color-ink: #2a1c2b;
+  --color-paper: #f8eee4;
+  --color-wine: #8c2947;
+  --color-wine-light: #a83a5a;
+
+  --font-display: 'Bodoni Moda', 'Didot', 'Bodoni MT', serif;
+  --font-text: 'Newsreader', Georgia, serif;
+}
