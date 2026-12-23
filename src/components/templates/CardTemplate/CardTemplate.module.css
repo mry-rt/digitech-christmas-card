@@ -1,0 +1,32 @@
+.card {
+  position: relative;
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.scene {
+  position: absolute;
+  inset: 0;
+}
+
+.music {
+  position: absolute;
+  top: max(8px, env(safe-area-inset-top));
+  right: 10px;
+  font-size: 1rem;
+}
+
+.story {
+  position: absolute;
+  inset: auto 0 0;
+  pointer-events: none;
+}
+
+/* Same limit as WIDE_LAYOUT in createChristmasScene.js */
+@media (min-aspect-ratio: 5/4) {
+  .story {
+    inset: 0 50% 0 0;
+    display: grid;
+    align-items: center;
+  }
+}

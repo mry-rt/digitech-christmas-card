@@ -1,0 +1,36 @@
+.button {
+  min-height: 44px;
+  border: 0;
+  border-radius: 2px;
+  transition: background 200ms ease;
+}
+
+.primary {
+  padding: 0 24px;
+  background: var(--color-text);
+  color: var(--color-ink);
+  font-weight: 500;
+}
+
+.primary:hover {
+  background: var(--color-accent);
+}
+
+.wine {
+  padding: 0 24px;
+  background: var(--color-wine);
+  color: var(--color-text);
+}
+
+.wine:hover {
+  background: var(--color-wine-light);
+}
+
+.text {
+  padding: 0 4px;
+  background: none;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
